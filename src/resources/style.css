@@ -21,6 +21,11 @@
 /* ------------------------------------------------------------ */
 
 
+html {
+  overflow-x: clip;
+}
+
+
 body {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, var(--main-width)) minmax(0, 1fr);
@@ -120,6 +125,7 @@ h4,
 h5,
 h6 {
   line-height: 100%;
+  overflow-x: clip;
 }
 
 h1 {
