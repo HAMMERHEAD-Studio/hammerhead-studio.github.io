@@ -2,7 +2,7 @@
   --fg: #000000;
   --bg: #f0f2f5;
 
-  --ff: sans-serif;
+  --ff: "Helvetica Neue", Arial, sans-serif;
 
   --main-width: 800px;
   --large-width: 800px;
@@ -53,27 +53,35 @@ header {
     transparent 100%
   );
 }
-
 header h1 {
   margin: 0;
   max-width: none;
   text-decoration: none;
 }
-
-
-nav {
+header nav,
+footer nav {
   display: flex;
   flex-wrap: wrap;
+  margin-top: 8px;
   gap: 16px;
-  margin: 8px auto 0px;
   white-space: nowrap;
+}
+header nav:nth-child(3) {
+  position: absolute;
+  top: 100%;
+  right: 16px;
+}
+@media only screen and (max-width: 560px) {
+  header div {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
 }
 
 
 main {
   grid-area: main;
 }
-
 main > *:first-child {
   margin-top: 24px;
 }
